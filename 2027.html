@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para ti · Año Nuevo 2027</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💘</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="fondo-2027">
+
+  <main class="layout single">
+    <div class="card-wrapper">
+      <svg class="sticker sticker-top-left" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 86C50 86 14 62 12 36C10.5 18 27 10 39 20C44.5 24.5 48 31 50 35C52 31 55.5 24.5 61 20C73 10 89.5 18 88 36C86 62 50 86 50 86Z" stroke="#c84b31" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <svg class="sticker sticker-bottom-right" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 86C50 86 14 62 12 36C10.5 18 27 10 39 20C44.5 24.5 48 31 50 35C52 31 55.5 24.5 61 20C73 10 89.5 18 88 36C86 62 50 86 50 86Z" fill="#c84b31" fill-opacity="0.85" stroke="#c84b31" stroke-width="4" stroke-linejoin="round"/>
+      </svg>
+
+      <div class="card">
+        <!-- VISTA BLOQUEADA (ANTES DE 2027) -->
+        <div id="locked-view">
+          <h1 class="handwritten-title">🔒Casi listo...</h1>
+          <p class="subtitle">
+            Mi primer regalo de 2027 se abrirá automáticamente cuando empiece el nuevo año.
+          </p>
+
+          <div class="countdown">
+            <div class="time-box"><span id="days">00</span><small>Días</small></div>
+            <div class="time-box"><span id="hours">00</span><small>Horas</small></div>
+            <div class="time-box"><span id="minutes">00</span><small>Min</small></div>
+            <div class="time-box"><span id="seconds">00</span><small>Seg</small></div>
+          </div>
+
+          <p class="badge">Disponible el 1 de enero de 2027 a las 00:00</p>
+        </div>
+
+        <!-- VISTA DESBLOQUEADA (A PARTIR DEL 1 DE ENERO A LAS 00:00) -->
+        <div id="unlocked-view" class="letter">
+          <div class="title-wrapper">
+            <h1 class="handwritten-title">¡Feliz 2027!</h1>
+          </div>
+          <p class="letter-body">
+Hola Marta, ¿ha sido larga la espera?
+
+Si estás leyendo esto, es porque ya hemos entrado en 2027 y quería que estas fueran las primeras palabras que leyeras este año...
+
+Puede que este 2026 creas que no ha sido uno de los mejores años, a pesar de según qué cosas que sí han merecido la pena. Por eso, no quería empezar este año deseándote un simple "Feliz año nuevo", sino que quería aprovechar para desearte algo más.
+
+Primero, deseo que sea un año lleno de logros y de deseos por cumplir (como tu tan deseado erasmus a Polonia). 
+
+Y no solo con eso, también que podamos disfrutar de un viaje que tanto nos merecemos para poder estar los dos juntos y desconectar de lo que nos agobia.
+
+Y se me ocurren tantas cosas que podría decirte, pero dejemos que este año las diga por nosotros y aprovechémoslo para hacer todo lo que deseamos.
+
+Ahora mismo no puedo prometerte ni regalarte nada, pero te dejo este mensaje como un vale por una cena donde tú elijas para inaugurar nuestro 2027.
+
+¡Ah, sí! Y como puedes ver, en esta página no hay una tira de fotos y eso es por un motivo muy claro, porque me gustaría que este año sigamos creando momentos especiales y disfrutemos el uno del otro como mejor sepamos.
+          </p>
+          <div class="signature">
+            <span>SIEMPRE CONTIGO</span>
+            <p class="handwritten-name">Antonio</p>
+          </div>
+        </div>
+
+        <div class="btn-container">
+          <a href="index.html" class="btn-secondary">← Volver a la primera carta</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
